@@ -1,0 +1,6 @@
+jupyter
+numpy
+pandas
+scipy
+ipykernel
+# pip install -r requirements.txt
